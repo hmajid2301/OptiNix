@@ -7,7 +7,7 @@ jobs:
   goreleaser:
     runs-on: nix
     steps:
-      - uses: https://data.forgejo.org/actions/checkout@v4
+      - uses: https://data.forgejo.org/actions/checkout@v7
         with:
           fetch-depth: 0
       - run: env -u GITHUB_TOKEN nix develop -c task release
@@ -18,7 +18,7 @@ jobs:
     env:
       AUD: u:1:c415cb89-554d-4cbb-92d0-05d23605aee8
     steps:
-      - uses: https://data.forgejo.org/actions/checkout@v4
+      - uses: https://data.forgejo.org/actions/checkout@v7
       - name: Fetch registry JWT
         run: |
           jwt=$(curl -sf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
