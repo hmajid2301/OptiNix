@@ -1,0 +1,33 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+enable-openid-connect: true
+jobs:
+  goreleaser:
+    runs-on: nix
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: nix develop -c task release
+        env:
+          GITEA_TOKEN: ${{ forgejo.token }}
+  image:
+    runs-on: nix
+    env:
+      AUD: u:1:c415cb89-554d-4cbb-92d0-05d23605aee8
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+      - name: Fetch registry JWT
+        run: |
+          jwt=$(curl -sf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" | jq -r .value)
+          echo "::add-mask::$jwt"
+          echo "REGISTRY_CREDS=jwt:$jwt" >> "$FORGEJO_ENV"
+          echo "IMAGE=${FORGEJO_SERVER_URL#https://}/$FORGEJO_REPOSITORY" >> "$FORGEJO_ENV"
+      - run: nix build .#container
+      - name: Publish
+        run: |
+          skopeo --insecure-policy --tmpdir "$RUNNER_TEMP" copy --dest-creds "$REGISTRY_CREDS" docker-archive:result "docker://$IMAGE:$FORGEJO_REF_NAME"
+          skopeo --insecure-policy --tmpdir "$RUNNER_TEMP" copy --dest-creds "$REGISTRY_CREDS" docker-archive:result "docker://$IMAGE:latest"

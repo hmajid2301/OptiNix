@@ -39,7 +39,6 @@ checksum:
 snapshot:
   name_template: "{{ incpatch .Version }}-next"
 
-gitlab_urls:
-  api: https://gitlab.com/api/v4/
-  download: https://gitlab.com
-  use_job_token: true
+gitea_urls:
+  api: https://forgejo.haseebmajid.dev/api/v1
+  download: https://forgejo.haseebmajid.dev
