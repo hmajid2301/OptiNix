@@ -17,8 +17,8 @@ schema = 3
     version = "v0.2.0"
     hash = "sha256-NiBX8EfOvLXNiK3pJaZX4N73YgfzdrzRXdiBFe3X3sE="
   [mod."github.com/charmbracelet/bubbles"]
-    version = "v0.21.0"
-    hash = "sha256-cfjUHgy9eq5SretTHuYuRaeeT6QmJYQBB9dsI8QSnW0="
+    version = "v0.21.1"
+    hash = "sha256-xikAcL7fsQHAsFKYiWClSXJeGWmPOMEmR2zof87qU5s="
   [mod."github.com/charmbracelet/bubbletea"]
     version = "v1.3.10"
     hash = "sha256-7wr85TLszu1CHNEMv+o4w+r24Z0xdzCgecPv+ZtRX/A="
@@ -35,11 +35,11 @@ schema = 3
     version = "v1.1.1-0.20250404203927-76690c660834"
     hash = "sha256-CwS1AyoRsPOFA4SrC0CTtwLnbg57FmmSW/mvVQUFYcc="
   [mod."github.com/charmbracelet/x/ansi"]
-    version = "v0.11.3"
-    hash = "sha256-MJW53Z/WEkUYe1Kg+nbNtfnzTQexrP2lHZKJRwwH+vE="
+    version = "v0.11.5"
+    hash = "sha256-wN1s0rHnHWqQyw0HdJ46diMxaExifyGZNdAg5Wd1Gt4="
   [mod."github.com/charmbracelet/x/cellbuf"]
-    version = "v0.0.14"
-    hash = "sha256-NRHGlYvCsoceP9aNYLWLKdkK4j5AMHHTPR4mil1xZTs="
+    version = "v0.0.15"
+    hash = "sha256-0S60XaWhKZG+TB3Kqe1oMn2Okwdq53nym8XayVSHHiM="
   [mod."github.com/charmbracelet/x/exp/golden"]
     version = "v0.0.0-20251215102626-e0db08df7383"
     hash = "sha256-tNgcqPmhDIF6CK7sGYWXNJZh7GogiL+SV3HzJK/ObEM="
@@ -47,20 +47,20 @@ schema = 3
     version = "v0.0.0-20251215102626-e0db08df7383"
     hash = "sha256-8V2dc298Hn2ffmFThbccRRI7CU13nnuK0Cl4/9E2lYg="
   [mod."github.com/charmbracelet/x/exp/teatest"]
-    version = "v0.0.0-20251215102626-e0db08df7383"
+    version = "v0.0.0-20261129002443-db5826c63fe5"
     hash = "sha256-QRe8f4/LHn6qVfMaFvylXphsKunkJXvopfl2fSZ9BmA="
   [mod."github.com/charmbracelet/x/term"]
     version = "v0.2.2"
     hash = "sha256-KF7IU1Luxl/sZP6XjomWB2e3lxSUS4/5AahhapGir/4="
   [mod."github.com/clipperhouse/displaywidth"]
-    version = "v0.6.2"
-    hash = "sha256-BZ6sBZJXzS50do3OLK0UApMz/KVV7jnLEcyddWJ1Q1w="
+    version = "v0.9.0"
+    hash = "sha256-9CNyTZPSncKQ7Y0my9DR4WYXDjtDHYNL512D691WDAM="
   [mod."github.com/clipperhouse/stringish"]
     version = "v0.1.1"
     hash = "sha256-Mp8M1CRbwr6dcJ4BD9tXD5I78ZgCFEm0GDxJv0GYReg="
   [mod."github.com/clipperhouse/uax29/v2"]
-    version = "v2.3.0"
-    hash = "sha256-dLL70mEOxrmYVoQjy2K7QvZiahAlJKOcFDz2mW/R/Do="
+    version = "v2.5.0"
+    hash = "sha256-Men4JLhiuEtAx8ZSzId5ciRWhud68o3k/B48ppwyxkM="
   [mod."github.com/davecgh/go-spew"]
     version = "v1.1.2-0.20180830191138-d8f796af33cc"
     hash = "sha256-fV9oI51xjHdOmEx6+dlq7Ku2Ag+m/bmbzPo6A4Y74qc="
