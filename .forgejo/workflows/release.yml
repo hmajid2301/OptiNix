@@ -10,7 +10,7 @@ jobs:
       - uses: https://data.forgejo.org/actions/checkout@v4
         with:
           fetch-depth: 0
-      - run: nix develop -c task release
+      - run: env -u GITHUB_TOKEN nix develop -c task release
         env:
           GITEA_TOKEN: ${{ forgejo.token }}
   image:
