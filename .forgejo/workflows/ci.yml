@@ -1,0 +1,37 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request: {}
+  workflow_dispatch: {}
+concurrency:
+  group: ci-${{ forgejo.ref }}
+  cancel-in-progress: true
+jobs:
+  ci:
+    uses: hmajid2301/ci/.forgejo/workflows/go-ci.yml@main
+    with:
+      env: |
+        CGO_ENABLED=0
+        XDG_DATA_HOME=/tmp/
+  integration:
+    runs-on: nix
+    env:
+      CGO_ENABLED: "0"
+      XDG_DATA_HOME: /tmp/
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+      - run: nix develop -c task tests:integration
+  generate:
+    if: forgejo.event_name == 'pull_request'
+    runs-on: nix
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+      - run: nix develop -c task generate
+      - run: git diff --exit-code
+  build:
+    if: forgejo.event_name == 'pull_request'
+    runs-on: nix
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+      - run: nix develop -c task build
