@@ -34,6 +34,8 @@ github.com/charmbracelet/x/exp/slice v0.0.0-20251215102626-e0db08df7383 h1:oqpXK
 github.com/charmbracelet/x/exp/slice v0.0.0-20251215102626-e0db08df7383/go.mod h1:vqEfX6xzqW1pKKZUUiFOKg0OQ7bCh54Q2vR/tserrRA=
 github.com/charmbracelet/x/exp/teatest v0.0.0-20261129002443-db5826c63fe5 h1:Q+sGL+59hiXnH++T52/YAEBMABk6FxUiI2G4l8Vd1Jc=
 github.com/charmbracelet/x/exp/teatest v0.0.0-20261129002443-db5826c63fe5/go.mod h1:aPVjFrBwbJgj5Qz1F0IXsnbcOVJcMKgu1ySUfTAxh7k=
+github.com/charmbracelet/x/exp/teatest v0.0.0-20261206002344-4cc49e817cf1 h1:SSy09eT6wX+JZSZrIM6x7XdwBEmIQ5L5vn9oN6//gZE=
+github.com/charmbracelet/x/exp/teatest v0.0.0-20261206002344-4cc49e817cf1/go.mod h1:aPVjFrBwbJgj5Qz1F0IXsnbcOVJcMKgu1ySUfTAxh7k=
 github.com/charmbracelet/x/term v0.2.2 h1:xVRT/S2ZcKdhhOuSP4t5cLi5o+JxklsoEObBSgfgZRk=
 github.com/charmbracelet/x/term v0.2.2/go.mod h1:kF8CY5RddLWrsgVwpw4kAa6TESp6EB5y3uxGLeCqzAI=
 github.com/clipperhouse/displaywidth v0.9.0 h1:Qb4KOhYwRiN3viMv1v/3cTBlz3AcAZX3+y9OLhMtAtA=
